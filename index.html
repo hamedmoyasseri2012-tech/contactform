@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <h1>contact us</h1>
+      <div>
+        <label for="fisrtname">
+          fisrt name
+          <input
+            type="text"
+            name="fisrtname"
+            id="first name"
+            aria-required="true"
+          />
+          <p>This field is required</p>
+        </label>
+        <div>
+          <label for="lastname"></label>
+          last name
+          <input type="text" name="lastname" id="lastname" aria-required="true" />
+          <p>this field is required</p>
+        </div>
+        <div>
+          <label for="email address">email address</label>
+
+          <input
+            type="text"
+            name="email address"
+            id="email address"
+            aria-required="true"
+          />
+          <p>this field is requrired</p>
+        </div>
+        <div>
+          <h4>Querry type</h4>
+          <div>
+            <input
+              type="radio"
+              name="Querry type"
+              id="enquiry"
+              value="required"
+              aria-required="true"
+            />
+            <label for="enquiry">General enquiry</label>
+          </div>
+          <div>
+            <input
+              type="radio"
+              name="Querry type"
+              id="support"
+              value="support"
+            />
+            <label for="support">support request </label>
+          </div>
+          <div>
+            <label for="">messege </label>
+            <textarea
+              name="messege"
+              id="messege"
+              aria-required="true"
+            ></textarea>
+            <p>this field is required</p>
+          </div>
+          <div>
+            <input type="checkbox" name="contact consent" />
+            <label for="">I consent to being contacted by the team </label>
+            <p></p>
+
+            <input
+              type="button"
+              name="submit"
+              id="submit-form"
+              value="submit"
+            />
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
